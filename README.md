@@ -1,10 +1,10 @@
-# cpscpts
+# cyberpatriot-scripts
 
 Install git and python3 with the following command:
   sudo apt install git python3
 
 Clone the repository to the machine with the following command:
-  sudo git clone https://www.github.com/nathantle/cpscpts
+  sudo git clone https://www.github.com/nathanle09/cyberpatriot-scripts
 
 cd into the cpscpts/linux directory with the following command:
   cd cpscpts/linux
